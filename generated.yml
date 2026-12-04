@@ -1,13 +1,13 @@
-generated_at: '2026-12-03T06:26:04.509727Z'
+generated_at: '2026-12-04T14:26:21.623947Z'
 sections:
 - name: Bio-Formats packages
   packages:
   - last_commit:
       author: sbesson
-      date: '2026-12-02'
-      sha: 7bbbee0377d861238396b4f9c0f533bfea693d3c
+      date: '2026-12-04'
+      sha: 0d70501c7db5456d370109c3dfb45cadd6a49898
       status: SUCCESS
-      url: https://github.com/ome/bioformats/commit/7bbbee0377d861238396b4f9c0f533bfea693d3c
+      url: https://github.com/ome/bioformats/commit/0d70501c7db5456d370109c3dfb45cadd6a49898
     last_release:
       date: '2026-11-20'
       tag_name: v9.0.0-rc5
@@ -21,8 +21,8 @@ sections:
         Environment. Bio-Formats is released under the  GNU General Public License
         (GPL); commercial licenses are available from  Glencoe Software. '
       open_issues: 171
-      size: 281530
-      stargazers_count: 436
+      size: 281551
+      stargazers_count: 437
       topics:
       - bio-formats
       - format-converter
@@ -34,9 +34,9 @@ sections:
       - metadata
       - whole-slide-imaging
       - wsi
-      updated_at: '2026-11-19T18:41:13Z'
+      updated_at: '2026-12-03T09:38:28Z'
     user: ome
-    workflow_run_status: FAILURE
+    workflow_run_status: SUCCESS
   - last_commit:
       author: sbesson
       date: '2026-11-23'
@@ -78,7 +78,7 @@ sections:
       created_at: '2020-11-17T14:55:39Z'
       description: Next-generation file format (NGFF) specifications for storing bioimaging
         data in the cloud.
-      open_issues: 120
+      open_issues: 119
       size: 16823
       stargazers_count: 183
       topics:
@@ -114,10 +114,10 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: will-moore
-      date: '2026-08-31'
-      sha: d5f88d80a2b1a3eacda64b591e1cfe6df4f51a82
+      date: '2026-12-04'
+      sha: 0d77c8a3c9ea2c4fd30192e8eff1dd6d56886fb6
       status: SUCCESS
-      url: https://github.com/ome/omero-cli-zarr/commit/d5f88d80a2b1a3eacda64b591e1cfe6df4f51a82
+      url: https://github.com/ome/omero-cli-zarr/commit/0d77c8a3c9ea2c4fd30192e8eff1dd6d56886fb6
     last_release:
       date: '2026-08-31'
       tag_name: v0.9.0
@@ -127,8 +127,8 @@ sections:
     repo_info:
       created_at: '2020-04-16T14:53:33Z'
       description: null
-      open_issues: 30
-      size: 502
+      open_issues: 27
+      size: 503
       stargazers_count: 22
       topics:
       - ngff
@@ -140,22 +140,22 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: jo-mueller
-      date: '2026-11-30'
-      sha: 642405192a59e7564919b1b96c9858005f2c3e59
+      date: '2026-12-03'
+      sha: 68e69f28ef15549ac7a1a8d660c5af536f86edc1
       status: FAILURE
-      url: https://github.com/ome-zarr-py/ome-zarr-py/commit/642405192a59e7564919b1b96c9858005f2c3e59
+      url: https://github.com/ome-zarr-py/ome-zarr-py/commit/68e69f28ef15549ac7a1a8d660c5af536f86edc1
     last_release:
-      date: '2026-10-07'
-      tag_name: v0.21.0
-      url: https://github.com/ome-zarr-py/ome-zarr-py/releases/tag/v0.21.0
+      date: '2026-12-03'
+      tag_name: v0.22.0
+      url: https://github.com/ome-zarr-py/ome-zarr-py/releases/tag/v0.22.0
     name: ome-zarr-py
     repo: ome/ome-zarr-py
     repo_info:
       created_at: '2020-05-06T09:40:59Z'
       description: Implementation of next-generation file format (NGFF) specifications
         for storing bioimaging data in the cloud.
-      open_issues: 87
-      size: 2566
+      open_issues: 86
+      size: 2575
       stargazers_count: 263
       topics:
       - ngff
@@ -164,7 +164,7 @@ sections:
       - zarr
       updated_at: '2026-11-24T14:05:53Z'
     user: ome
-    workflow_run_status: FAILURE
+    workflow_run_status: SUCCESS
   - last_commit:
       author: sbesson
       date: '2026-11-17'
@@ -198,7 +198,7 @@ sections:
     repo_info:
       created_at: '2024-03-12T15:38:57Z'
       description: OMERO Zarr Pixel Buffer Implementation
-      open_issues: 7
+      open_issues: 8
       size: 554
       stargazers_count: 2
       topics: []
@@ -302,10 +302,10 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: thewtex
-      date: '2026-12-02'
-      sha: 6721637055e61899ba7dc254550073b0da6b5f88
+      date: '2026-12-03'
+      sha: aca5c04509f2e0c7729a62468b96103934652fb1
       status: SUCCESS
-      url: https://github.com/fideus-labs/ngff-zarr/commit/6721637055e61899ba7dc254550073b0da6b5f88
+      url: https://github.com/fideus-labs/ngff-zarr/commit/aca5c04509f2e0c7729a62468b96103934652fb1
     last_release:
       date: '2026-11-13'
       tag_name: ts-v0.42.0
@@ -316,8 +316,8 @@ sections:
       created_at: '2022-09-27T00:37:16Z'
       description: A lean and kind Open Microscopy Environment (OME) Next Generation
         File Format (NGFF) Zarr implementation.
-      open_issues: 29
-      size: 18903
+      open_issues: 27
+      size: 18947
       stargazers_count: 75
       topics:
       - dask
@@ -348,11 +348,11 @@ sections:
         workflows.
       open_issues: 12
       size: 199549
-      stargazers_count: 53
+      stargazers_count: 54
       topics:
       - ome-ngff
       - ome-zarr
-      updated_at: '2026-11-12T15:42:26Z'
+      updated_at: '2026-12-03T08:36:39Z'
     user: BioVisionCenter
     workflow_run_status: FAILURE
   - last_commit:
@@ -610,21 +610,21 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: sbesson
-      date: '2026-10-27'
-      sha: a0b06f6c68e130ef8b6b3012b2627a27b8708a6b
+      date: '2026-12-04'
+      sha: c4e53da2f8f6e1a74c235aade2be53c0d1745b8f
       status: SUCCESS
-      url: https://github.com/ome/omero-insight/commit/a0b06f6c68e130ef8b6b3012b2627a27b8708a6b
+      url: https://github.com/ome/omero-insight/commit/c4e53da2f8f6e1a74c235aade2be53c0d1745b8f
     last_release:
-      date: '2024-09-16'
-      tag_name: v5.8.6
-      url: https://github.com/ome/omero-insight/releases/tag/v5.8.6
+      date: '2026-12-04'
+      tag_name: v5.9.0
+      url: https://github.com/ome/omero-insight/releases/tag/v5.9.0
     name: omero-insight
     repo: ome/omero-insight
     repo_info:
       created_at: '2019-02-18T10:01:04Z'
       description: Gradle project containing insight java client for OMERO
-      open_issues: 132
-      size: 24913
+      open_issues: 130
+      size: 24919
       stargazers_count: 9
       topics:
       - client
@@ -678,7 +678,7 @@ sections:
     repo_info:
       created_at: '2019-08-05T15:05:08Z'
       description: Django-based OMERO.web client
-      open_issues: 154
+      open_issues: 155
       size: 26730
       stargazers_count: 25
       topics:
@@ -1016,17 +1016,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-02'
-      sha: 0464b12b26344f376bdbf6f4fc0d5f53cac210cc
+      date: '2026-12-03'
+      sha: be71c4bc433e2c6580456778243d4b8ea7c52520
       status: null
-      url: https://github.com/ome/status/commit/0464b12b26344f376bdbf6f4fc0d5f53cac210cc
+      url: https://github.com/ome/status/commit/be71c4bc433e2c6580456778243d4b8ea7c52520
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 548
+      size: 558
       stargazers_count: 1
       topics:
       - dashboard
