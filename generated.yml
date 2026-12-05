@@ -1,4 +1,4 @@
-generated_at: '2026-12-04T14:26:21.623947Z'
+generated_at: '2026-12-05T15:17:40.799113Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -20,7 +20,7 @@ sections:
         life sciences image file formats. It is developed by the  Open Microscopy
         Environment. Bio-Formats is released under the  GNU General Public License
         (GPL); commercial licenses are available from  Glencoe Software. '
-      open_issues: 171
+      open_issues: 173
       size: 281551
       stargazers_count: 437
       topics:
@@ -316,7 +316,7 @@ sections:
       created_at: '2022-09-27T00:37:16Z'
       description: A lean and kind Open Microscopy Environment (OME) Next Generation
         File Format (NGFF) Zarr implementation.
-      open_issues: 27
+      open_issues: 25
       size: 18947
       stargazers_count: 75
       topics:
@@ -886,7 +886,7 @@ sections:
     repo_info:
       created_at: '2013-09-29T22:16:03Z'
       description: An OMERO.web app for creating Figures from images in OMERO
-      open_issues: 67
+      open_issues: 68
       size: 15471
       stargazers_count: 22
       topics:
@@ -1016,17 +1016,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-03'
-      sha: be71c4bc433e2c6580456778243d4b8ea7c52520
+      date: '2026-12-04'
+      sha: bc46cc6196a647b815119d06c917b085ff6ee4ff
       status: null
-      url: https://github.com/ome/status/commit/be71c4bc433e2c6580456778243d4b8ea7c52520
+      url: https://github.com/ome/status/commit/bc46cc6196a647b815119d06c917b085ff6ee4ff
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 558
+      size: 559
       stargazers_count: 1
       topics:
       - dashboard
