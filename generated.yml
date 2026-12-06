@@ -1,4 +1,4 @@
-generated_at: '2026-12-05T15:17:40.799113Z'
+generated_at: '2026-12-06T15:20:27.807316Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -20,7 +20,7 @@ sections:
         life sciences image file formats. It is developed by the  Open Microscopy
         Environment. Bio-Formats is released under the  GNU General Public License
         (GPL); commercial licenses are available from  Glencoe Software. '
-      open_issues: 173
+      open_issues: 174
       size: 281551
       stargazers_count: 437
       topics:
@@ -36,7 +36,7 @@ sections:
       - wsi
       updated_at: '2026-12-03T09:38:28Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: sbesson
       date: '2026-11-23'
@@ -154,7 +154,7 @@ sections:
       created_at: '2020-05-06T09:40:59Z'
       description: Implementation of next-generation file format (NGFF) specifications
         for storing bioimaging data in the cloud.
-      open_issues: 86
+      open_issues: 90
       size: 2575
       stargazers_count: 263
       topics:
@@ -354,7 +354,7 @@ sections:
       - ome-zarr
       updated_at: '2026-12-03T08:36:39Z'
     user: BioVisionCenter
-    workflow_run_status: FAILURE
+    workflow_run_status: SUCCESS
   - last_commit:
       author: clbarnes
       date: '2026-11-30'
@@ -474,7 +474,7 @@ sections:
       - server
       updated_at: '2026-10-06T07:41:15Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: sbesson
       date: '2026-03-26'
@@ -527,7 +527,7 @@ sections:
       - util
       updated_at: '2026-03-31T07:54:34Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: sbesson
       date: '2026-03-31'
@@ -862,8 +862,8 @@ sections:
     repo_info:
       created_at: '2016-12-04T12:13:15Z'
       description: An OMERO.web app allowing to view images
-      open_issues: 67
-      size: 12828
+      open_issues: 69
+      size: 13227
       stargazers_count: 20
       topics:
       - omero
@@ -886,8 +886,8 @@ sections:
     repo_info:
       created_at: '2013-09-29T22:16:03Z'
       description: An OMERO.web app for creating Figures from images in OMERO
-      open_issues: 68
-      size: 15471
+      open_issues: 70
+      size: 14193
       stargazers_count: 22
       topics:
       - omero
@@ -1016,17 +1016,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-04'
-      sha: bc46cc6196a647b815119d06c917b085ff6ee4ff
+      date: '2026-12-05'
+      sha: db410e2217340f522456fa1e699d341e570a5108
       status: null
-      url: https://github.com/ome/status/commit/bc46cc6196a647b815119d06c917b085ff6ee4ff
+      url: https://github.com/ome/status/commit/db410e2217340f522456fa1e699d341e570a5108
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 559
+      size: 568
       stargazers_count: 1
       topics:
       - dashboard
