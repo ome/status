@@ -1,13 +1,13 @@
-generated_at: '2026-12-10T22:03:25.305139Z'
+generated_at: '2026-12-11T22:57:50.398405Z'
 sections:
 - name: Bio-Formats packages
   packages:
   - last_commit:
       author: sbesson
-      date: '2026-12-09'
-      sha: 6437d6e1f967bee9863100269eff33f202ed0c84
+      date: '2026-12-11'
+      sha: 7e6747ad06edcec2d4aaf4cdbb28f4b0b27564f2
       status: SUCCESS
-      url: https://github.com/ome/bioformats/commit/6437d6e1f967bee9863100269eff33f202ed0c84
+      url: https://github.com/ome/bioformats/commit/7e6747ad06edcec2d4aaf4cdbb28f4b0b27564f2
     last_release:
       date: '2026-11-20'
       tag_name: v9.0.0-rc5
@@ -20,8 +20,8 @@ sections:
         life sciences image file formats. It is developed by the  Open Microscopy
         Environment. Bio-Formats is released under the  GNU General Public License
         (GPL); commercial licenses are available from  Glencoe Software. '
-      open_issues: 177
-      size: 281524
+      open_issues: 173
+      size: 281793
       stargazers_count: 438
       topics:
       - bio-formats
@@ -78,8 +78,8 @@ sections:
       created_at: '2020-11-17T14:55:39Z'
       description: Next-generation file format (NGFF) specifications for storing bioimaging
         data in the cloud.
-      open_issues: 123
-      size: 16657
+      open_issues: 126
+      size: 16659
       stargazers_count: 183
       topics:
       - bioimaging
@@ -127,7 +127,7 @@ sections:
     repo_info:
       created_at: '2020-04-16T14:53:33Z'
       description: null
-      open_issues: 26
+      open_issues: 27
       size: 518
       stargazers_count: 22
       topics:
@@ -198,7 +198,7 @@ sections:
     repo_info:
       created_at: '2024-03-12T15:38:57Z'
       description: OMERO Zarr Pixel Buffer Implementation
-      open_issues: 9
+      open_issues: 10
       size: 554
       stargazers_count: 2
       topics: []
@@ -302,10 +302,10 @@ sections:
     workflow_run_status: FAILURE
   - last_commit:
       author: thewtex
-      date: '2026-12-10'
-      sha: ee399aad2969542385ab00d2e6395fef6dbbffca
+      date: '2026-12-11'
+      sha: aaca1975cacec1f1c7d317b10aec46a033799336
       status: SUCCESS
-      url: https://github.com/fideus-labs/ngff-zarr/commit/ee399aad2969542385ab00d2e6395fef6dbbffca
+      url: https://github.com/fideus-labs/ngff-zarr/commit/aaca1975cacec1f1c7d317b10aec46a033799336
     last_release:
       date: '2026-12-09'
       tag_name: ts-v0.43.0
@@ -316,8 +316,8 @@ sections:
       created_at: '2022-09-27T00:37:16Z'
       description: A lean and kind Open Microscopy Environment (OME) Next Generation
         File Format (NGFF) Zarr implementation.
-      open_issues: 29
-      size: 18069
+      open_issues: 25
+      size: 18725
       stargazers_count: 75
       topics:
       - dask
@@ -357,10 +357,10 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: LDeakin
-      date: '2026-12-09'
-      sha: 10fb9c45242f5b7b4415eef46d22d86b884e3b9c
+      date: '2026-12-10'
+      sha: dbe3f9989226654fb7122a4e403d53582db8be60
       status: SUCCESS
-      url: https://github.com/zarrs/ome_zarr_metadata/commit/10fb9c45242f5b7b4415eef46d22d86b884e3b9c
+      url: https://github.com/zarrs/ome_zarr_metadata/commit/dbe3f9989226654fb7122a4e403d53582db8be60
     last_release:
       date: '2026-03-31'
       tag_name: v0.3.0
@@ -370,8 +370,8 @@ sections:
     repo_info:
       created_at: '2024-07-22T22:01:37Z'
       description: A Rust library for OME-Zarr (previously OME-NGFF) metadata
-      open_issues: 12
-      size: 154
+      open_issues: 7
+      size: 170
       stargazers_count: 9
       topics:
       - ome
@@ -870,7 +870,7 @@ sections:
       - webapp
       updated_at: '2026-11-09T13:38:43Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: will-moore
       date: '2026-12-10'
@@ -886,7 +886,7 @@ sections:
     repo_info:
       created_at: '2013-09-29T22:16:03Z'
       description: An OMERO.web app for creating Figures from images in OMERO
-      open_issues: 64
+      open_issues: 63
       size: 14228
       stargazers_count: 22
       topics:
@@ -1016,17 +1016,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-09'
-      sha: 150597ec331564dcd6dd6e780e816ac6d6359643
+      date: '2026-12-10'
+      sha: 77cace6067475fc7f202c63eb8b62f1789583fe3
       status: null
-      url: https://github.com/ome/status/commit/150597ec331564dcd6dd6e780e816ac6d6359643
+      url: https://github.com/ome/status/commit/77cace6067475fc7f202c63eb8b62f1789583fe3
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 589
+      size: 591
       stargazers_count: 1
       topics:
       - dashboard
@@ -1062,9 +1062,7 @@ sections:
       updated_at: '2026-09-11T09:11:02Z'
     user: ome
     workflow_run_status: SUCCESS
-  - disabled_workflows:
-    - Molecule
-    last_commit:
+  - last_commit:
       author: pwalczysko
       date: '2026-07-20'
       sha: 1b15178254b19c4344715a0a97cce87419a34c3c
@@ -1085,10 +1083,8 @@ sections:
       - server
       updated_at: '2026-09-24T08:43:25Z'
     user: ome
-    workflow_run_status: NO_WORKFLOWS
-  - disabled_workflows:
-    - Molecule
-    last_commit:
+    workflow_run_status: SUCCESS
+  - last_commit:
       author: pwalczysko
       date: '2026-07-20'
       sha: c7707b5f42db7e3ef848beeb77b053faec66dc1d
@@ -1109,7 +1105,7 @@ sections:
       - openmicroscopy
       updated_at: '2026-07-20T10:58:14Z'
     user: ome
-    workflow_run_status: NO_WORKFLOWS
+    workflow_run_status: SUCCESS
   - last_commit:
       author: jburel
       date: '2025-12-06'
