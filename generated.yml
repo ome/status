@@ -1,17 +1,17 @@
-generated_at: '2026-12-13T20:59:30.862696Z'
+generated_at: '2026-12-15T00:47:29.840663Z'
 sections:
 - name: Bio-Formats packages
   packages:
   - last_commit:
-      author: sbesson
-      date: '2026-12-11'
-      sha: 7e6747ad06edcec2d4aaf4cdbb28f4b0b27564f2
+      author: melissalinkert
+      date: '2026-12-14'
+      sha: 06a96f3988b0c99b3846853006e34b5617c2b92b
       status: SUCCESS
-      url: https://github.com/ome/bioformats/commit/7e6747ad06edcec2d4aaf4cdbb28f4b0b27564f2
+      url: https://github.com/ome/bioformats/commit/06a96f3988b0c99b3846853006e34b5617c2b92b
     last_release:
-      date: '2026-11-20'
-      tag_name: v9.0.0-rc5
-      url: https://github.com/ome/bioformats/releases/tag/v9.0.0-rc5
+      date: '2026-12-14'
+      tag_name: v9.0.0
+      url: https://github.com/ome/bioformats/releases/tag/v9.0.0
     name: bioformats
     repo: ome/bioformats
     repo_info:
@@ -21,7 +21,7 @@ sections:
         Environment. Bio-Formats is released under the  GNU General Public License
         (GPL); commercial licenses are available from  Glencoe Software. '
       open_issues: 173
-      size: 281793
+      size: 281797
       stargazers_count: 438
       topics:
       - bio-formats
@@ -38,18 +38,22 @@ sections:
     user: ome
     workflow_run_status: SUCCESS
   - last_commit:
-      author: sbesson
-      date: '2026-11-23'
-      sha: 09a8f7231d01b1dd826fd0325fb60306c99868d5
+      author: melissalinkert
+      date: '2026-12-14'
+      sha: 257e43f7f4a05ecff8e6c7623212580a46be6d15
       status: SUCCESS
-      url: https://github.com/ome/bio-formats-examples/commit/09a8f7231d01b1dd826fd0325fb60306c99868d5
+      url: https://github.com/ome/bio-formats-examples/commit/257e43f7f4a05ecff8e6c7623212580a46be6d15
+    last_release:
+      date: '2026-12-14'
+      tag_name: v9.0.1
+      url: https://github.com/ome/bio-formats-examples/releases/tag/v9.0.1
     name: bio-formats-examples
     repo: ome/bio-formats-examples
     repo_info:
       created_at: '2013-11-11T14:42:35Z'
       description: Examples of usage of the Bio-Formats API
       open_issues: 0
-      size: 478
+      size: 491
       stargazers_count: 13
       topics:
       - api
@@ -64,10 +68,10 @@ sections:
   packages:
   - last_commit:
       author: joshmoore
-      date: '2026-12-10'
-      sha: 02eadcfedf14714c4ba0ef721459f17fd0959795
+      date: '2026-12-14'
+      sha: 7e3215e94dc83f0cc5538ba7ca2b00cb5c01bc6c
       status: SUCCESS
-      url: https://github.com/ome/ngff/commit/02eadcfedf14714c4ba0ef721459f17fd0959795
+      url: https://github.com/ome/ngff/commit/7e3215e94dc83f0cc5538ba7ca2b00cb5c01bc6c
     last_release:
       date: '2026-11-24'
       tag_name: 0.6.0
@@ -79,7 +83,7 @@ sections:
       description: Next-generation file format (NGFF) specifications for storing bioimaging
         data in the cloud.
       open_issues: 128
-      size: 16659
+      size: 16661
       stargazers_count: 183
       topics:
       - bioimaging
@@ -139,11 +143,11 @@ sections:
     user: ome
     workflow_run_status: SUCCESS
   - last_commit:
-      author: jo-mueller
-      date: '2026-12-03'
-      sha: 68e69f28ef15549ac7a1a8d660c5af536f86edc1
+      author: DimitriPapadopoulos
+      date: '2026-12-14'
+      sha: ed6bcced25b213812003169252d4cb868fc6daa5
       status: FAILURE
-      url: https://github.com/ome-zarr-py/ome-zarr-py/commit/68e69f28ef15549ac7a1a8d660c5af536f86edc1
+      url: https://github.com/ome-zarr-py/ome-zarr-py/commit/ed6bcced25b213812003169252d4cb868fc6daa5
     last_release:
       date: '2026-12-03'
       tag_name: v0.22.0
@@ -154,8 +158,8 @@ sections:
       created_at: '2020-05-06T09:40:59Z'
       description: Implementation of next-generation file format (NGFF) specifications
         for storing bioimaging data in the cloud.
-      open_issues: 93
-      size: 2575
+      open_issues: 92
+      size: 2569
       stargazers_count: 264
       topics:
       - ngff
@@ -164,7 +168,7 @@ sections:
       - zarr
       updated_at: '2026-12-12T14:43:36Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: sbesson
       date: '2026-11-17'
@@ -302,14 +306,14 @@ sections:
     workflow_run_status: FAILURE
   - last_commit:
       author: thewtex
-      date: '2026-12-13'
-      sha: 0d2e3e339ad82e724cfdf3354eed87bfb28c6038
-      status: SUCCESS
-      url: https://github.com/fideus-labs/ngff-zarr/commit/0d2e3e339ad82e724cfdf3354eed87bfb28c6038
+      date: '2026-12-14'
+      sha: d965fa6990dd5a60ad62a80c29e82584233ebdc2
+      status: FAILURE
+      url: https://github.com/fideus-labs/ngff-zarr/commit/d965fa6990dd5a60ad62a80c29e82584233ebdc2
     last_release:
-      date: '2026-12-09'
-      tag_name: ts-v0.43.0
-      url: https://github.com/fideus-labs/ngff-zarr/releases/tag/ts-v0.43.0
+      date: '2026-12-14'
+      tag_name: ts-v0.44.0
+      url: https://github.com/fideus-labs/ngff-zarr/releases/tag/ts-v0.44.0
     name: ngff-zarr
     repo: fideus-labs/ngff-zarr
     repo_info:
@@ -317,7 +321,7 @@ sections:
       description: A lean and kind Open Microscopy Environment (OME) Next Generation
         File Format (NGFF) Zarr implementation.
       open_issues: 24
-      size: 18726
+      size: 18801
       stargazers_count: 75
       topics:
       - dask
@@ -398,7 +402,7 @@ sections:
       created_at: '2024-11-20T10:56:54Z'
       description: A minimal Python package for reading, writing and validating OME-Zarr
         (meta)data
-      open_issues: 27
+      open_issues: 26
       size: 2096
       stargazers_count: 40
       topics:
@@ -793,11 +797,11 @@ sections:
     user: ome
     workflow_run_status: SUCCESS
   - last_commit:
-      author: will-moore
-      date: '2026-10-23'
-      sha: 636540edd446910373ee2f91100356497e205722
+      author: sbesson
+      date: '2026-12-14'
+      sha: 58e4a3dfc2049c557708d3c3b4b3be54023ce89b
       status: SUCCESS
-      url: https://github.com/ome/omero-scripts/commit/636540edd446910373ee2f91100356497e205722
+      url: https://github.com/ome/omero-scripts/commit/58e4a3dfc2049c557708d3c3b4b3be54023ce89b
     last_release:
       date: '2026-01-29'
       tag_name: v5.10.0
@@ -807,8 +811,8 @@ sections:
     repo_info:
       created_at: '2012-07-02T22:16:36Z'
       description: Core OMERO Scripts
-      open_issues: 18
-      size: 1936
+      open_issues: 15
+      size: 1937
       stargazers_count: 15
       topics:
       - omero
@@ -1016,17 +1020,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-12'
-      sha: 2ee31c2d075efc55029bb0d4f63a6ef9be1b1ae9
+      date: '2026-12-13'
+      sha: 85f27d720db95d007bb89ef78cbbf3cc07ebcc86
       status: null
-      url: https://github.com/ome/status/commit/2ee31c2d075efc55029bb0d4f63a6ef9be1b1ae9
+      url: https://github.com/ome/status/commit/85f27d720db95d007bb89ef78cbbf3cc07ebcc86
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 527
+      size: 528
       stargazers_count: 1
       topics:
       - dashboard
