@@ -1,4 +1,4 @@
-generated_at: '2026-12-15T00:47:29.840663Z'
+generated_at: '2026-12-16T01:58:37.233977Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -36,7 +36,7 @@ sections:
       - wsi
       updated_at: '2026-12-10T18:31:20Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: melissalinkert
       date: '2026-12-14'
@@ -82,8 +82,8 @@ sections:
       created_at: '2020-11-17T14:55:39Z'
       description: Next-generation file format (NGFF) specifications for storing bioimaging
         data in the cloud.
-      open_issues: 128
-      size: 16661
+      open_issues: 135
+      size: 16666
       stargazers_count: 183
       topics:
       - bioimaging
@@ -143,11 +143,11 @@ sections:
     user: ome
     workflow_run_status: SUCCESS
   - last_commit:
-      author: DimitriPapadopoulos
-      date: '2026-12-14'
-      sha: ed6bcced25b213812003169252d4cb868fc6daa5
+      author: jo-mueller
+      date: '2026-12-15'
+      sha: 5350cd2b655b9a222b3e0ff082d71450eb293dda
       status: FAILURE
-      url: https://github.com/ome-zarr-py/ome-zarr-py/commit/ed6bcced25b213812003169252d4cb868fc6daa5
+      url: https://github.com/ome-zarr-py/ome-zarr-py/commit/5350cd2b655b9a222b3e0ff082d71450eb293dda
     last_release:
       date: '2026-12-03'
       tag_name: v0.22.0
@@ -158,8 +158,8 @@ sections:
       created_at: '2020-05-06T09:40:59Z'
       description: Implementation of next-generation file format (NGFF) specifications
         for storing bioimaging data in the cloud.
-      open_issues: 92
-      size: 2569
+      open_issues: 91
+      size: 2599
       stargazers_count: 264
       topics:
       - ngff
@@ -189,21 +189,21 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: sbesson
-      date: '2026-11-17'
-      sha: 15b4fd228a36154d0851291dd38a9a599dc5de58
+      date: '2026-12-15'
+      sha: a74abe2de823cf82754602643134917303065b0f
       status: SUCCESS
-      url: https://github.com/glencoesoftware/omero-zarr-pixel-buffer/commit/15b4fd228a36154d0851291dd38a9a599dc5de58
+      url: https://github.com/glencoesoftware/omero-zarr-pixel-buffer/commit/a74abe2de823cf82754602643134917303065b0f
     last_release:
-      date: '2026-10-21'
-      tag_name: v0.7.2
-      url: https://github.com/glencoesoftware/omero-zarr-pixel-buffer/releases/tag/v0.7.2
+      date: '2026-12-15'
+      tag_name: v0.8.0-rc2
+      url: https://github.com/glencoesoftware/omero-zarr-pixel-buffer/releases/tag/v0.8.0-rc2
     name: omero-zarr-pixel-buffer
     repo: glencoesoftware/omero-zarr-pixel-buffer
     repo_info:
       created_at: '2024-03-12T15:38:57Z'
       description: OMERO Zarr Pixel Buffer Implementation
-      open_issues: 10
-      size: 554
+      open_issues: 9
+      size: 639
       stargazers_count: 2
       topics: []
       updated_at: '2026-11-09T11:39:45Z'
@@ -320,7 +320,7 @@ sections:
       created_at: '2022-09-27T00:37:16Z'
       description: A lean and kind Open Microscopy Environment (OME) Next Generation
         File Format (NGFF) Zarr implementation.
-      open_issues: 24
+      open_issues: 27
       size: 18801
       stargazers_count: 75
       topics:
@@ -522,7 +522,7 @@ sections:
     repo_info:
       created_at: '2018-12-12T10:25:49Z'
       description: Gradle project containing common utilities for OMERO
-      open_issues: 1
+      open_issues: 2
       size: 1897
       stargazers_count: 1
       topics:
@@ -547,7 +547,7 @@ sections:
     repo_info:
       created_at: '2018-12-12T15:49:08Z'
       description: Gradle project for the ROMIO library of OMERO
-      open_issues: 3
+      open_issues: 4
       size: 648
       stargazers_count: 0
       topics:
@@ -573,7 +573,7 @@ sections:
     repo_info:
       created_at: '2018-12-13T09:10:43Z'
       description: Gradle project containing main server logic for OMERO
-      open_issues: 36
+      open_issues: 38
       size: 6064
       stargazers_count: 8
       topics:
@@ -600,7 +600,7 @@ sections:
     repo_info:
       created_at: '2018-12-13T11:14:30Z'
       description: Gradle project containing Ice remoting code for OMERO
-      open_issues: 32
+      open_issues: 33
       size: 9359
       stargazers_count: 0
       topics:
@@ -853,10 +853,10 @@ sections:
   packages:
   - last_commit:
       author: will-moore
-      date: '2026-11-16'
-      sha: c5fc4b196618a9dd1c373aa0de86f6763f87d74b
+      date: '2026-12-15'
+      sha: c3f065b08d6b2c826e6d150946ae6b5bd475a20d
       status: SUCCESS
-      url: https://github.com/ome/omero-iviewer/commit/c5fc4b196618a9dd1c373aa0de86f6763f87d74b
+      url: https://github.com/ome/omero-iviewer/commit/c3f065b08d6b2c826e6d150946ae6b5bd475a20d
     last_release:
       date: '2026-11-16'
       tag_name: v0.21.0
@@ -866,8 +866,8 @@ sections:
     repo_info:
       created_at: '2016-12-04T12:13:15Z'
       description: An OMERO.web app allowing to view images
-      open_issues: 71
-      size: 13427
+      open_issues: 66
+      size: 14042
       stargazers_count: 20
       topics:
       - omero
@@ -877,21 +877,21 @@ sections:
     workflow_run_status: FAILURE
   - last_commit:
       author: will-moore
-      date: '2026-12-10'
-      sha: eda33a947217d41a263ff46bf98e143fc41e719b
-      status: FAILURE
-      url: https://github.com/ome/omero-figure/commit/eda33a947217d41a263ff46bf98e143fc41e719b
+      date: '2026-12-15'
+      sha: 4de7dd5ec9f26b02752b1f3ca0ade9bf5d1f9476
+      status: SUCCESS
+      url: https://github.com/ome/omero-figure/commit/4de7dd5ec9f26b02752b1f3ca0ade9bf5d1f9476
     last_release:
-      date: '2026-09-08'
-      tag_name: v8.0.1
-      url: https://github.com/ome/omero-figure/releases/tag/v8.0.1
+      date: '2026-12-15'
+      tag_name: v9.0.0
+      url: https://github.com/ome/omero-figure/releases/tag/v9.0.0
     name: omero-figure
     repo: ome/omero-figure
     repo_info:
       created_at: '2013-09-29T22:16:03Z'
       description: An OMERO.web app for creating Figures from images in OMERO
       open_issues: 63
-      size: 14228
+      size: 14231
       stargazers_count: 22
       topics:
       - omero
@@ -1020,17 +1020,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-13'
-      sha: 85f27d720db95d007bb89ef78cbbf3cc07ebcc86
+      date: '2026-12-15'
+      sha: cebcac092819752d661e64ba830f4870d4e240e7
       status: null
-      url: https://github.com/ome/status/commit/85f27d720db95d007bb89ef78cbbf3cc07ebcc86
+      url: https://github.com/ome/status/commit/cebcac092819752d661e64ba830f4870d4e240e7
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 528
+      size: 538
       stargazers_count: 1
       topics:
       - dashboard
