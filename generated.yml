@@ -1,4 +1,4 @@
-generated_at: '2026-12-17T12:31:35.666521Z'
+generated_at: '2026-12-18T12:06:21.584828Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -36,7 +36,7 @@ sections:
       - wsi
       updated_at: '2026-12-10T18:31:20Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: melissalinkert
       date: '2026-12-14'
@@ -67,11 +67,11 @@ sections:
 - name: OME-NGFF
   packages:
   - last_commit:
-      author: kevinyamauchi
+      author: jo-mueller
       date: '2026-12-17'
-      sha: 39fd467d4b6f8c7d29ebe17ddd1bf8812f86156c
+      sha: 26536954f2ed536e5e77e61af8336174bd299074
       status: SUCCESS
-      url: https://github.com/ome/ngff/commit/39fd467d4b6f8c7d29ebe17ddd1bf8812f86156c
+      url: https://github.com/ome/ngff/commit/26536954f2ed536e5e77e61af8336174bd299074
     last_release:
       date: '2026-11-24'
       tag_name: 0.6.0
@@ -82,8 +82,8 @@ sections:
       created_at: '2020-11-17T14:55:39Z'
       description: Next-generation file format (NGFF) specifications for storing bioimaging
         data in the cloud.
-      open_issues: 127
-      size: 16677
+      open_issues: 126
+      size: 16716
       stargazers_count: 183
       topics:
       - bioimaging
@@ -305,11 +305,11 @@ sections:
     user: ome
     workflow_run_status: FAILURE
   - last_commit:
-      author: thewtex
-      date: '2026-12-16'
-      sha: d41de7a125d7f809c2a91285ffc61d1ead5ab05f
+      author: EmilDohne
+      date: '2026-12-18'
+      sha: 5afe93f7c59fd29c2744f205becaf58bb7ec7d40
       status: SUCCESS
-      url: https://github.com/fideus-labs/ngff-zarr/commit/d41de7a125d7f809c2a91285ffc61d1ead5ab05f
+      url: https://github.com/fideus-labs/ngff-zarr/commit/5afe93f7c59fd29c2744f205becaf58bb7ec7d40
     last_release:
       date: '2026-12-14'
       tag_name: ts-v0.44.0
@@ -320,9 +320,9 @@ sections:
       created_at: '2022-09-27T00:37:16Z'
       description: A lean and kind Open Microscopy Environment (OME) Next Generation
         File Format (NGFF) Zarr implementation.
-      open_issues: 28
-      size: 20780
-      stargazers_count: 75
+      open_issues: 29
+      size: 21853
+      stargazers_count: 77
       topics:
       - dask
       - imaging
@@ -331,7 +331,7 @@ sections:
       - ome-zarr
       - ome-zarr-converter
       - python
-      updated_at: '2026-11-09T12:05:26Z'
+      updated_at: '2026-12-18T10:12:49Z'
     user: fideus-labs
     workflow_run_status: FAILURE
   - last_commit:
@@ -402,7 +402,7 @@ sections:
       created_at: '2024-11-20T10:56:54Z'
       description: A minimal Python package for reading, writing and validating OME-Zarr
         (meta)data
-      open_issues: 28
+      open_issues: 29
       size: 2096
       stargazers_count: 40
       topics:
@@ -480,11 +480,11 @@ sections:
     user: ome
     workflow_run_status: SUCCESS
   - last_commit:
-      author: sbesson
-      date: '2026-03-26'
-      sha: 100a486f61917a7601b44c343387b7eb35bb534f
+      author: chris-allan
+      date: '2026-12-18'
+      sha: d2451d5a8793cd1a7b61afe36fc424b85d59be0a
       status: SUCCESS
-      url: https://github.com/ome/omero-model/commit/100a486f61917a7601b44c343387b7eb35bb534f
+      url: https://github.com/ome/omero-model/commit/d2451d5a8793cd1a7b61afe36fc424b85d59be0a
     last_release:
       date: '2026-03-26'
       tag_name: v5.7.5
@@ -506,13 +506,13 @@ sections:
       - omero
       updated_at: '2026-03-26T10:36:56Z'
     user: ome
-    workflow_run_status: FAILURE
+    workflow_run_status: SUCCESS
   - last_commit:
-      author: sbesson
-      date: '2026-03-31'
-      sha: b3ec381de37646f94905d28d409073bf14b3802c
+      author: chris-allan
+      date: '2026-12-18'
+      sha: 95e9cee43e77a12ca87d4bb3b7782e215f2d5ebb
       status: SUCCESS
-      url: https://github.com/ome/omero-common/commit/b3ec381de37646f94905d28d409073bf14b3802c
+      url: https://github.com/ome/omero-common/commit/95e9cee43e77a12ca87d4bb3b7782e215f2d5ebb
     last_release:
       date: '2026-03-31'
       tag_name: v5.7.5
@@ -533,11 +533,11 @@ sections:
     user: ome
     workflow_run_status: SUCCESS
   - last_commit:
-      author: sbesson
-      date: '2026-03-31'
-      sha: 2f497ed3b7da2fd21c0a0fca2f213b90d4548ca1
+      author: chris-allan
+      date: '2026-12-18'
+      sha: 5b4dfb058cf5aaf4a1b9c85d0f061a5fc3b1d0f1
       status: SUCCESS
-      url: https://github.com/ome/omero-romio/commit/2f497ed3b7da2fd21c0a0fca2f213b90d4548ca1
+      url: https://github.com/ome/omero-romio/commit/5b4dfb058cf5aaf4a1b9c85d0f061a5fc3b1d0f1
     last_release:
       date: '2026-03-31'
       tag_name: v5.8.5
@@ -559,11 +559,11 @@ sections:
     user: ome
     workflow_run_status: SUCCESS
   - last_commit:
-      author: sbesson
-      date: '2026-08-14'
-      sha: f32f4b4f28ea838156c8573b0d62b9962a9f67b3
-      status: SUCCESS
-      url: https://github.com/ome/omero-server/commit/f32f4b4f28ea838156c8573b0d62b9962a9f67b3
+      author: chris-allan
+      date: '2026-12-18'
+      sha: 78b2d350f08be9e91182a54aeaf1aa806b4a30d7
+      status: PENDING
+      url: https://github.com/ome/omero-server/commit/78b2d350f08be9e91182a54aeaf1aa806b4a30d7
     last_release:
       date: '2026-05-05'
       tag_name: v5.7.5
@@ -573,7 +573,7 @@ sections:
     repo_info:
       created_at: '2018-12-13T09:10:43Z'
       description: Gradle project containing main server logic for OMERO
-      open_issues: 38
+      open_issues: 37
       size: 6064
       stargazers_count: 8
       topics:
@@ -584,13 +584,13 @@ sections:
       - server
       updated_at: '2026-08-14T06:45:40Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: PENDING
   - last_commit:
-      author: sbesson
-      date: '2026-08-14'
-      sha: bcd12676d5748c372df3c9e379422cf390b8f53c
-      status: SUCCESS
-      url: https://github.com/ome/omero-blitz/commit/bcd12676d5748c372df3c9e379422cf390b8f53c
+      author: chris-allan
+      date: '2026-12-18'
+      sha: 4808620e20da7bc84263e566a56027c8ac841319
+      status: FAILURE
+      url: https://github.com/ome/omero-blitz/commit/4808620e20da7bc84263e566a56027c8ac841319
     last_release:
       date: '2026-05-07'
       tag_name: v5.8.5
@@ -611,7 +611,7 @@ sections:
       - server
       updated_at: '2026-08-14T06:45:56Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: sbesson
       date: '2026-12-04'
@@ -682,7 +682,7 @@ sections:
     repo_info:
       created_at: '2019-08-05T15:05:08Z'
       description: Django-based OMERO.web client
-      open_issues: 159
+      open_issues: 160
       size: 26761
       stargazers_count: 24
       topics:
@@ -877,21 +877,21 @@ sections:
     workflow_run_status: FAILURE
   - last_commit:
       author: will-moore
-      date: '2026-12-16'
-      sha: 834669f8c075aaf54859232529b7e66eca7d5aa8
+      date: '2026-12-17'
+      sha: 0ded2bf5d8b51f92d7303909e1399dfa759d695e
       status: SUCCESS
-      url: https://github.com/ome/omero-figure/commit/834669f8c075aaf54859232529b7e66eca7d5aa8
+      url: https://github.com/ome/omero-figure/commit/0ded2bf5d8b51f92d7303909e1399dfa759d695e
     last_release:
-      date: '2026-12-15'
-      tag_name: v9.0.0
-      url: https://github.com/ome/omero-figure/releases/tag/v9.0.0
+      date: '2026-12-17'
+      tag_name: v9.1.0
+      url: https://github.com/ome/omero-figure/releases/tag/v9.1.0
     name: omero-figure
     repo: ome/omero-figure
     repo_info:
       created_at: '2013-09-29T22:16:03Z'
       description: An OMERO.web app for creating Figures from images in OMERO
-      open_issues: 64
-      size: 14233
+      open_issues: 65
+      size: 14238
       stargazers_count: 22
       topics:
       - omero
@@ -1020,17 +1020,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-16'
-      sha: 14e6ec5361c97e59ec8075735f37b8cb7bb42a00
+      date: '2026-12-17'
+      sha: c9e1239e7a9954636050daf6659c66ae0c6bfb31
       status: null
-      url: https://github.com/ome/status/commit/14e6ec5361c97e59ec8075735f37b8cb7bb42a00
+      url: https://github.com/ome/status/commit/c9e1239e7a9954636050daf6659c66ae0c6bfb31
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 549
+      size: 550
       stargazers_count: 1
       topics:
       - dashboard
