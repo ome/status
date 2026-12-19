@@ -1,4 +1,4 @@
-generated_at: '2026-12-18T12:06:21.584828Z'
+generated_at: '2026-12-19T11:35:54.287193Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -36,7 +36,7 @@ sections:
       - wsi
       updated_at: '2026-12-10T18:31:20Z'
     user: ome
-    workflow_run_status: FAILURE
+    workflow_run_status: SUCCESS
   - last_commit:
       author: melissalinkert
       date: '2026-12-14'
@@ -67,11 +67,11 @@ sections:
 - name: OME-NGFF
   packages:
   - last_commit:
-      author: jo-mueller
-      date: '2026-12-17'
-      sha: 26536954f2ed536e5e77e61af8336174bd299074
+      author: lubianat
+      date: '2026-12-18'
+      sha: 9bb0aa088bcb9f337649bbdfc1fab6dcfefb9f79
       status: SUCCESS
-      url: https://github.com/ome/ngff/commit/26536954f2ed536e5e77e61af8336174bd299074
+      url: https://github.com/ome/ngff/commit/9bb0aa088bcb9f337649bbdfc1fab6dcfefb9f79
     last_release:
       date: '2026-11-24'
       tag_name: 0.6.0
@@ -83,7 +83,7 @@ sections:
       description: Next-generation file format (NGFF) specifications for storing bioimaging
         data in the cloud.
       open_issues: 126
-      size: 16716
+      size: 16717
       stargazers_count: 183
       topics:
       - bioimaging
@@ -91,10 +91,12 @@ sections:
       - data-science
       - file-formats
       - spec
-      updated_at: '2026-11-26T14:17:40Z'
+      updated_at: '2026-12-19T09:26:05Z'
     user: ome
     workflow_run_status: SUCCESS
-  - last_commit:
+  - disabled_workflows:
+    - Deploy VitePress site to Pages
+    last_commit:
       author: will-moore
       date: '2026-10-19'
       sha: 8ecdd3025ceccd48199f6231a9312408693082e7
@@ -115,7 +117,7 @@ sections:
       topics: []
       updated_at: '2026-10-19T16:27:13Z'
     user: BioNGFF
-    workflow_run_status: SUCCESS
+    workflow_run_status: NO_WORKFLOWS
   - last_commit:
       author: dominikl
       date: '2026-12-10'
@@ -144,10 +146,10 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: jo-mueller
-      date: '2026-12-15'
-      sha: 5350cd2b655b9a222b3e0ff082d71450eb293dda
-      status: FAILURE
-      url: https://github.com/ome-zarr-py/ome-zarr-py/commit/5350cd2b655b9a222b3e0ff082d71450eb293dda
+      date: '2026-12-18'
+      sha: 41a4838d08f62eb62c1c0cdad0d6f01c9d2da87b
+      status: SUCCESS
+      url: https://github.com/ome-zarr-py/ome-zarr-py/commit/41a4838d08f62eb62c1c0cdad0d6f01c9d2da87b
     last_release:
       date: '2026-12-03'
       tag_name: v0.22.0
@@ -158,8 +160,8 @@ sections:
       created_at: '2020-05-06T09:40:59Z'
       description: Implementation of next-generation file format (NGFF) specifications
         for storing bioimaging data in the cloud.
-      open_issues: 91
-      size: 2599
+      open_issues: 90
+      size: 2601
       stargazers_count: 264
       topics:
       - ngff
@@ -168,7 +170,7 @@ sections:
       - zarr
       updated_at: '2026-12-12T14:43:36Z'
     user: ome
-    workflow_run_status: FAILURE
+    workflow_run_status: SUCCESS
   - last_commit:
       author: sbesson
       date: '2026-11-17'
@@ -466,7 +468,7 @@ sections:
         strong links to the microscopy community. Funded by private and public research
         grants, OME has been a major force on the international microscopy stage since
         2000.
-      open_issues: 23
+      open_issues: 22
       size: 1985681
       stargazers_count: 222
       topics:
@@ -480,11 +482,11 @@ sections:
     user: ome
     workflow_run_status: SUCCESS
   - last_commit:
-      author: chris-allan
+      author: sbesson
       date: '2026-12-18'
-      sha: d2451d5a8793cd1a7b61afe36fc424b85d59be0a
+      sha: 182a7358b7f622bff058063992eadd09e82815c0
       status: SUCCESS
-      url: https://github.com/ome/omero-model/commit/d2451d5a8793cd1a7b61afe36fc424b85d59be0a
+      url: https://github.com/ome/omero-model/commit/182a7358b7f622bff058063992eadd09e82815c0
     last_release:
       date: '2026-03-26'
       tag_name: v5.7.5
@@ -494,8 +496,8 @@ sections:
     repo_info:
       created_at: '2018-12-11T10:57:55Z'
       description: Gradle project for generating model jar for OMERO
-      open_issues: 10
-      size: 7027
+      open_issues: 9
+      size: 7032
       stargazers_count: 0
       topics:
       - component
@@ -523,7 +525,7 @@ sections:
       created_at: '2018-12-12T10:25:49Z'
       description: Gradle project containing common utilities for OMERO
       open_issues: 2
-      size: 1897
+      size: 1899
       stargazers_count: 1
       topics:
       - library
@@ -548,7 +550,7 @@ sections:
       created_at: '2018-12-12T15:49:08Z'
       description: Gradle project for the ROMIO library of OMERO
       open_issues: 4
-      size: 648
+      size: 650
       stargazers_count: 0
       topics:
       - io
@@ -562,7 +564,7 @@ sections:
       author: chris-allan
       date: '2026-12-18'
       sha: 78b2d350f08be9e91182a54aeaf1aa806b4a30d7
-      status: PENDING
+      status: SUCCESS
       url: https://github.com/ome/omero-server/commit/78b2d350f08be9e91182a54aeaf1aa806b4a30d7
     last_release:
       date: '2026-05-05'
@@ -574,7 +576,7 @@ sections:
       created_at: '2018-12-13T09:10:43Z'
       description: Gradle project containing main server logic for OMERO
       open_issues: 37
-      size: 6064
+      size: 6057
       stargazers_count: 8
       topics:
       - component
@@ -584,13 +586,13 @@ sections:
       - server
       updated_at: '2026-08-14T06:45:40Z'
     user: ome
-    workflow_run_status: PENDING
+    workflow_run_status: SUCCESS
   - last_commit:
       author: chris-allan
       date: '2026-12-18'
-      sha: 4808620e20da7bc84263e566a56027c8ac841319
-      status: FAILURE
-      url: https://github.com/ome/omero-blitz/commit/4808620e20da7bc84263e566a56027c8ac841319
+      sha: 8418830fe5a9af9a8b8205012bfd13e879b8ca04
+      status: SUCCESS
+      url: https://github.com/ome/omero-blitz/commit/8418830fe5a9af9a8b8205012bfd13e879b8ca04
     last_release:
       date: '2026-05-07'
       tag_name: v5.8.5
@@ -601,7 +603,7 @@ sections:
       created_at: '2018-12-13T11:14:30Z'
       description: Gradle project containing Ice remoting code for OMERO
       open_issues: 33
-      size: 9359
+      size: 9363
       stargazers_count: 0
       topics:
       - component
@@ -611,7 +613,7 @@ sections:
       - server
       updated_at: '2026-08-14T06:45:56Z'
     user: ome
-    workflow_run_status: FAILURE
+    workflow_run_status: SUCCESS
   - last_commit:
       author: sbesson
       date: '2026-12-04'
@@ -1020,17 +1022,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-17'
-      sha: c9e1239e7a9954636050daf6659c66ae0c6bfb31
+      date: '2026-12-18'
+      sha: 5092503ff9959c734e8070b404cd2d36236fbbc0
       status: null
-      url: https://github.com/ome/status/commit/c9e1239e7a9954636050daf6659c66ae0c6bfb31
+      url: https://github.com/ome/status/commit/5092503ff9959c734e8070b404cd2d36236fbbc0
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 550
+      size: 560
       stargazers_count: 1
       topics:
       - dashboard
