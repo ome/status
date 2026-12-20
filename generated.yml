@@ -1,4 +1,4 @@
-generated_at: '2026-12-19T11:35:54.287193Z'
+generated_at: '2026-12-20T11:44:04.327254Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -533,7 +533,7 @@ sections:
       - util
       updated_at: '2026-03-31T07:54:34Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: chris-allan
       date: '2026-12-18'
@@ -657,7 +657,7 @@ sections:
     repo_info:
       created_at: '2019-08-05T15:04:56Z'
       description: Python project containing Ice remoting code for OMERO
-      open_issues: 61
+      open_issues: 62
       size: 12107
       stargazers_count: 28
       topics:
@@ -1022,10 +1022,10 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-18'
-      sha: 5092503ff9959c734e8070b404cd2d36236fbbc0
+      date: '2026-12-19'
+      sha: dfe127dae92cb91228fb4570beb24dca6677fb02
       status: null
-      url: https://github.com/ome/status/commit/5092503ff9959c734e8070b404cd2d36236fbbc0
+      url: https://github.com/ome/status/commit/dfe127dae92cb91228fb4570beb24dca6677fb02
     name: status
     repo: ome/status
     repo_info:
