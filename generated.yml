@@ -1,4 +1,4 @@
-generated_at: '2026-12-22T13:37:00.639991Z'
+generated_at: '2026-12-23T13:13:39.302522Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -20,7 +20,7 @@ sections:
         life sciences image file formats. It is developed by the  Open Microscopy
         Environment. Bio-Formats is released under the  GNU General Public License
         (GPL); commercial licenses are available from  Glencoe Software. '
-      open_issues: 177
+      open_issues: 178
       size: 281797
       stargazers_count: 438
       topics:
@@ -36,7 +36,7 @@ sections:
       - wsi
       updated_at: '2026-12-10T18:31:20Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: melissalinkert
       date: '2026-12-14'
@@ -83,7 +83,7 @@ sections:
       description: Next-generation file format (NGFF) specifications for storing bioimaging
         data in the cloud.
       open_issues: 125
-      size: 16717
+      size: 16963
       stargazers_count: 183
       topics:
       - bioimaging
@@ -226,7 +226,7 @@ sections:
     repo_info:
       created_at: '2022-05-24T11:39:57Z'
       description: Web page for validating OME-NGFF files
-      open_issues: 17
+      open_issues: 18
       size: 2786
       stargazers_count: 14
       topics:
@@ -377,7 +377,7 @@ sections:
       created_at: '2024-07-22T22:01:37Z'
       description: A Rust library for OME-Zarr (previously OME-NGFF) metadata
       open_issues: 7
-      size: 170
+      size: 208
       stargazers_count: 9
       topics:
       - ome
@@ -924,7 +924,9 @@ sections:
       updated_at: '2026-11-11T10:43:29Z'
     user: German-BioImaging
     workflow_run_status: SUCCESS
-  - last_commit:
+  - disabled_workflows:
+    - PyPI
+    last_commit:
       author: Tom-TBT
       date: '2026-10-21'
       sha: c124d4ee812461497a50ce6ffd5c5d6630b60301
@@ -947,7 +949,7 @@ sections:
       - omero-web
       updated_at: '2026-10-21T13:22:32Z'
     user: German-BioImaging
-    workflow_run_status: SUCCESS
+    workflow_run_status: NO_WORKFLOWS
 - name: OME Linked Data
   packages:
   - disabled_workflows:
@@ -1022,17 +1024,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-21'
-      sha: 0de72bba4aba775ce325b5f59fd856c90921b3e7
+      date: '2026-12-22'
+      sha: b94c7cd42ee6ecf6193d5c5b68d8cc770918a50e
       status: null
-      url: https://github.com/ome/status/commit/0de72bba4aba775ce325b5f59fd856c90921b3e7
+      url: https://github.com/ome/status/commit/b94c7cd42ee6ecf6193d5c5b68d8cc770918a50e
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 571
+      size: 581
       stargazers_count: 1
       topics:
       - dashboard
