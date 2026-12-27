@@ -1,4 +1,4 @@
-generated_at: '2026-12-26T12:33:47.251225Z'
+generated_at: '2026-12-27T12:46:17.071254Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -20,7 +20,7 @@ sections:
         life sciences image file formats. It is developed by the  Open Microscopy
         Environment. Bio-Formats is released under the  GNU General Public License
         (GPL); commercial licenses are available from  Glencoe Software. '
-      open_issues: 178
+      open_issues: 179
       size: 281797
       stargazers_count: 438
       topics:
@@ -63,7 +63,7 @@ sections:
       - maven
       updated_at: '2026-10-13T13:23:36Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
 - name: OME-NGFF
   packages:
   - last_commit:
@@ -143,7 +143,7 @@ sections:
       - zarr
       updated_at: '2026-08-31T07:44:46Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: jo-mueller
       date: '2026-12-18'
@@ -160,7 +160,7 @@ sections:
       created_at: '2020-05-06T09:40:59Z'
       description: Implementation of next-generation file format (NGFF) specifications
         for storing bioimaging data in the cloud.
-      open_issues: 91
+      open_issues: 92
       size: 2601
       stargazers_count: 264
       topics:
@@ -170,7 +170,7 @@ sections:
       - zarr
       updated_at: '2026-12-12T14:43:36Z'
     user: ome
-    workflow_run_status: FAILURE
+    workflow_run_status: SUCCESS
   - last_commit:
       author: sbesson
       date: '2026-11-17'
@@ -188,7 +188,7 @@ sections:
       topics: []
       updated_at: '2026-12-08T11:46:07Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: sbesson
       date: '2026-12-21'
@@ -324,7 +324,7 @@ sections:
         File Format (NGFF) Zarr implementation.
       open_issues: 28
       size: 22136
-      stargazers_count: 79
+      stargazers_count: 80
       topics:
       - dask
       - imaging
@@ -333,7 +333,7 @@ sections:
       - ome-zarr
       - ome-zarr-converter
       - python
-      updated_at: '2026-12-25T00:37:50Z'
+      updated_at: '2026-12-27T09:02:01Z'
     user: fideus-labs
     workflow_run_status: FAILURE
   - last_commit:
@@ -352,7 +352,7 @@ sections:
       created_at: '2024-07-08T08:18:08Z'
       description: ngio is a Python library to streamline OME-Zarr image analysis
         workflows.
-      open_issues: 13
+      open_issues: 14
       size: 201182
       stargazers_count: 55
       topics:
@@ -360,7 +360,7 @@ sections:
       - ome-zarr
       updated_at: '2026-12-10T15:53:03Z'
     user: BioVisionCenter
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: LDeakin
       date: '2026-12-10'
@@ -639,7 +639,7 @@ sections:
       - omero
       updated_at: '2026-10-28T14:02:56Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
 - name: OMERO Python packages
   packages:
   - last_commit:
@@ -718,7 +718,7 @@ sections:
       - python
       updated_at: '2025-11-25T15:02:46Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: sbesson
       date: '2026-01-05'
@@ -771,7 +771,7 @@ sections:
       - python
       updated_at: '2025-12-11T13:35:00Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: jburel
       date: '2026-10-15'
@@ -822,7 +822,7 @@ sections:
       - scripts
       updated_at: '2026-10-23T12:42:15Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: erickmartins
       date: '2025-11-30'
@@ -1024,17 +1024,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-25'
-      sha: abe9e7b6c3d300f367b24e09fc147232b03570bf
+      date: '2026-12-26'
+      sha: befd9f73cd045fe3f6698e644b31d5b57676b22a
       status: null
-      url: https://github.com/ome/status/commit/abe9e7b6c3d300f367b24e09fc147232b03570bf
+      url: https://github.com/ome/status/commit/befd9f73cd045fe3f6698e644b31d5b57676b22a
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 592
+      size: 513
       stargazers_count: 1
       topics:
       - dashboard
@@ -1159,7 +1159,7 @@ sections:
       - openmicroscopy
       updated_at: '2026-11-02T15:18:28Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
   - last_commit:
       author: pwalczysko
       date: '2026-08-05'
@@ -1182,4 +1182,4 @@ sections:
       - openmicroscopy
       updated_at: '2026-08-05T13:59:47Z'
     user: ome
-    workflow_run_status: SUCCESS
+    workflow_run_status: FAILURE
