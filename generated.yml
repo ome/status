@@ -1,4 +1,4 @@
-generated_at: '2026-12-31T13:58:43.837594Z'
+generated_at: '2027-01-01T14:37:55.355319Z'
 sections:
 - name: Bio-Formats packages
   packages:
@@ -22,7 +22,7 @@ sections:
         (GPL); commercial licenses are available from  Glencoe Software. '
       open_issues: 179
       size: 281797
-      stargazers_count: 438
+      stargazers_count: 439
       topics:
       - bio-formats
       - format-converter
@@ -34,7 +34,7 @@ sections:
       - metadata
       - whole-slide-imaging
       - wsi
-      updated_at: '2026-12-10T18:31:20Z'
+      updated_at: '2027-01-01T13:41:35Z'
     user: ome
     workflow_run_status: FAILURE
   - last_commit:
@@ -308,10 +308,10 @@ sections:
     workflow_run_status: FAILURE
   - last_commit:
       author: thewtex
-      date: '2026-12-21'
-      sha: 00f6c53e5f2c699ce89c7ebfa8c69bbba59eee5e
+      date: '2026-12-31'
+      sha: 2057b62885b2127ccb3839bffc2097db95bef4f2
       status: SUCCESS
-      url: https://github.com/fideus-labs/ngff-zarr/commit/00f6c53e5f2c699ce89c7ebfa8c69bbba59eee5e
+      url: https://github.com/fideus-labs/ngff-zarr/commit/2057b62885b2127ccb3839bffc2097db95bef4f2
     last_release:
       date: '2026-12-21'
       tag_name: ts-v0.44.1
@@ -323,7 +323,7 @@ sections:
       description: A lean and kind Open Microscopy Environment (OME) Next Generation
         File Format (NGFF) Zarr implementation.
       open_issues: 33
-      size: 22136
+      size: 22185
       stargazers_count: 80
       topics:
       - dask
@@ -352,8 +352,8 @@ sections:
       created_at: '2024-07-08T08:18:08Z'
       description: ngio is a Python library to streamline OME-Zarr image analysis
         workflows.
-      open_issues: 16
-      size: 196069
+      open_issues: 17
+      size: 196077
       stargazers_count: 55
       topics:
       - ome-ngff
@@ -1024,17 +1024,17 @@ sections:
     workflow_run_status: SUCCESS
   - last_commit:
       author: github-actions[bot]
-      date: '2026-12-30'
-      sha: 0913099d571825d51d25f3581b03b76098b80f66
+      date: '2026-12-31'
+      sha: c4d4732cb597183445cc87c4c8ba44fcaf7151b1
       status: null
-      url: https://github.com/ome/status/commit/0913099d571825d51d25f3581b03b76098b80f66
+      url: https://github.com/ome/status/commit/c4d4732cb597183445cc87c4c8ba44fcaf7151b1
     name: status
     repo: ome/status
     repo_info:
       created_at: '2019-08-22T12:20:48Z'
       description: Status dashboard for the OME project
       open_issues: 8
-      size: 534
+      size: 535
       stargazers_count: 1
       topics:
       - dashboard
